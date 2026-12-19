@@ -67,7 +67,7 @@ def notebook(archive_sha,weight_sha):
             entry.update(execution_count=None,outputs=[])
         cells.append(entry)
     add("""# AI 375 · Fine-tuning YOLOv8s on VisDrone
-Mansoor Ali · F2023376161 · A-3
+
 
 Upload AI375_train_val.zip to the top level of My Drive. Connect a Colab GPU and run all. Allow Drive access. If Drive authorization is unavailable in VS Code, upload this notebook at colab.research.google.com. Use only your own generated archive and checkpoints.
 
