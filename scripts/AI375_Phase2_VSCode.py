@@ -241,7 +241,7 @@ cfg={'path':str(data),'train':'images/train','val':'images/val','test':'images/t
 (audit/'visdrone.yaml').write_text(yaml.safe_dump(cfg,sort_keys=False))
 (audit/'README.txt').write_text('Rebuild using the Phase 2 script and three raw ZIPs. Change YAML root if moving the dataset. Small means area below 1024 original pixels. Review dHash matches and the previews manually. Ignored boxes are stored as x1,y1,x2,y2,raw class.')
 blocked=bool(flags['id'] or flags['sha256'])
-record=dict(seed=seed,student='Mansoor Ali',student_id='F2023376161',section='A-3',counts=summary.to_dict('index'),
+
     corrections=stats_all,flagged_rows=flags,blocked=blocked,python=platform.python_version(),numpy=np.__version__,pandas=pd.__version__)
 (audit/'summary.json').write_text(json.dumps(record,indent=2))
 print('Audit folder',audit)
