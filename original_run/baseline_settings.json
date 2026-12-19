@@ -31,9 +31,9 @@
   "reviewed_audit": "20261216_174153_284587",
   "precision": "default FP32",
   "protocol": {
-    "student": "Mansoor Ali",
-    "id": "F2023376161",
-    "section": "A-3",
+    "student": "Erva Farooq",
+    "id": "F2023376176",
+    "section": "A-1",
     "seed": 42,
     "weights": "yolov8s.pt",
     "imgsz": 960,
