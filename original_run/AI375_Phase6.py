@@ -294,7 +294,7 @@ def main():
             ax.text(j,i,f'{pct[i,j]:.1f}',ha='center',va='center',fontsize=8,color='white' if pct[i,j]>55 else '#10273c')
     save(fig,'06_confusion')
     (out/'selection.json').write_text(json.dumps(chosen,indent=2))
-    (out/'notes.txt').write_text("""Mansoor Ali / AI 375 / F2023376161 / A-3
+    
 VisDrone test-dev. Six mapped classes. Score >= 0.25, matching IoU >= 0.50.
 The paired JPGs are ordered ground truth, baseline, fine-tuned. Ignored detections are excluded. Box labels are suppressed where text would overlap. examples.csv retains all coordinates and scores.
 Seed 42 sampled distinct images using ground truth only: top 80 small shares with >=10 common targets, top 100 crowded above the cutoff, top 80 occlusion counts (all native categories), 80 nearest the median and 80 sparsest positive scenes. Inspect occlusion manually. Small means area below 1024 original pixels squared.
