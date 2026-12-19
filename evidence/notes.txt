@@ -1,0 +1,8 @@
+ | Erva Farooq F2023376176 | A-1 |
+VisDrone test-dev. Six mapped classes. Score >= 0.25, matching IoU >= 0.50.
+The paired JPGs are ordered ground truth, baseline, fine-tuned. Ignored detections are excluded. Box labels are suppressed where text would overlap. examples.csv retains all coordinates and scores.
+Seed 42 sampled distinct images using ground truth only: top 80 small shares with >=10 common targets, top 100 crowded above the cutoff, top 80 occlusion counts (all native categories), 80 nearest the median and 80 sparsest positive scenes. Inspect occlusion manually. Small means area below 1024 original pixels squared.
+PR is pooled. AP is computed per class then averaged. Paired confidence only covers targets both models detected. A higher score is not proof of better calibration.
+Confusion matrices pair remaining wrong-class overlaps after correct matches. Each misclassification counts as an FP and FN in scoring. Background represents residual misses and extra detections.
+Original best.pt failed to load. The highest validation mAP50-95 among recoverable candidates selected recovered_memory.pt. The saved best.pt is this recovery copy.
+CPU timing excludes decoding and rendering. Use timings.csv for repeat-level results.

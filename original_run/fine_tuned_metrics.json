@@ -1,0 +1,18 @@
+{
+  "images": 1610,
+  "targets": 68202,
+  "tp": 35465,
+  "fp": 15362,
+  "fn": 32737,
+  "precision": 0.697759065063844,
+  "recall": 0.5199994135069352,
+  "mAP50": 0.4412063204000806,
+  "mAP50_95": 0.26125702947023827,
+  "fp_per_image": 9.541614906832297,
+  "small_targets": 47373,
+  "small_recall": 0.3927131488400566,
+  "operating_confidence": 0.25,
+  "matching_iou": 0.5,
+  "scope": "six shared groups",
+  "timing": "Deferred to paired benchmark"
+}

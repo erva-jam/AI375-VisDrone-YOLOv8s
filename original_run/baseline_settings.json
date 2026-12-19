@@ -1,0 +1,136 @@
+{
+  "split": "test-dev",
+  "images": 1610,
+  "weights": "yolov8s.pt",
+  "sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+  "manifest": "d4f8077cbdfa41d122369dcc03abb94f47e3a07aa007beb170c0c2d78c32ca17",
+  "options": {
+    "rect": false,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 500,
+    "agnostic_nms": true,
+    "augment": false,
+    "batch": 1,
+    "device": "cpu",
+    "imgsz": 960,
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7
+    ],
+    "verbose": false,
+    "save": false
+  },
+  "torch": "2.14.1+cpu",
+  "ultralytics": "8.4.242",
+  "python": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+  "reviewed_audit": "20261216_174153_284587",
+  "precision": "default FP32",
+  "protocol": {
+    "student": "Mansoor Ali",
+    "id": "F2023376161",
+    "section": "A-3",
+    "seed": 42,
+    "weights": "yolov8s.pt",
+    "imgsz": 960,
+    "expected_images": {
+      "train": 6471,
+      "val": 548,
+      "test-dev": 1610
+    },
+    "common_groups": {
+      "person": {
+        "coco": [
+          0
+        ],
+        "raw": [
+          1,
+          2
+        ]
+      },
+      "bicycle": {
+        "coco": [
+          1
+        ],
+        "raw": [
+          3
+        ]
+      },
+      "car": {
+        "coco": [
+          2
+        ],
+        "raw": [
+          4
+        ]
+      },
+      "motorcycle": {
+        "coco": [
+          3
+        ],
+        "raw": [
+          10
+        ]
+      },
+      "bus": {
+        "coco": [
+          5
+        ],
+        "raw": [
+          9
+        ]
+      },
+      "truck": {
+        "coco": [
+          7
+        ],
+        "raw": [
+          6
+        ]
+      }
+    },
+    "unsupported_raw": [
+      5,
+      7,
+      8
+    ],
+    "train": {
+      "epochs": 30,
+      "batch": 4,
+      "optimizer": "AdamW",
+      "lr0": 0.001,
+      "weight_decay": 0.0005,
+      "warmup_epochs": 3,
+      "patience": 8,
+      "mosaic": 0.5,
+      "close_mosaic": 5,
+      "fliplr": 0.5,
+      "flipud": 0.0,
+      "mixup": 0.0,
+      "scale": 0.3,
+      "amp": true,
+      "deterministic": true,
+      "save": true,
+      "save_period": 5
+    },
+    "evaluation": {
+      "batch": 1,
+      "half": false,
+      "rect": false,
+      "conf": 0.001,
+      "iou": 0.7,
+      "max_det": 500,
+      "agnostic_nms": true,
+      "augment": false,
+      "operating_conf": 0.25,
+      "match_iou": 0.5,
+      "warmups": 30,
+      "timed_images": 200,
+      "repeats": 3
+    }
+  }
+}

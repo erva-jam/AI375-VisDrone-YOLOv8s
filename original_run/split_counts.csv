@@ -1,0 +1,4 @@
+split,images,objects,small,occluded,empty
+test-dev,1610,75102,50816,32883,0
+train,6471,343200,207521,175898,0
+val,548,38759,26575,21949,0

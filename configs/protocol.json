@@ -1,0 +1,9 @@
+{
+ "student": "Erva Farooq", "id": "F2023376176", "section": "A-1",
+ "seed": 42, "weights": "yolov8s.pt", "imgsz": 960,
+ "expected_images": {"train":6471,"val":548,"test-dev":1610},
+ "common_groups": {"person":{"coco":[0],"raw":[1,2]},"bicycle":{"coco":[1],"raw":[3]},"car":{"coco":[2],"raw":[4]},"motorcycle":{"coco":[3],"raw":[10]},"bus":{"coco":[5],"raw":[9]},"truck":{"coco":[7],"raw":[6]}},
+ "unsupported_raw":[5,7,8],
+ "train":{"epochs":30,"batch":4,"optimizer":"AdamW","lr0":0.001,"weight_decay":0.0005,"warmup_epochs":3,"patience":8,"mosaic":0.5,"close_mosaic":5,"fliplr":0.5,"flipud":0.0,"mixup":0.0,"scale":0.3,"amp":true,"deterministic":true,"save":true,"save_period":5},
+ "evaluation":{"batch":1,"half":false,"rect":false,"conf":0.001,"iou":0.7,"max_det":500,"agnostic_nms":true,"augment":false,"operating_conf":0.25,"match_iou":0.5,"warmups":30,"timed_images":200,"repeats":3}
+}
